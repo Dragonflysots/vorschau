@@ -1,7 +1,7 @@
 // Hält die Testversion auch ohne Netz startbereit (auch ohne Empfang).
 // Netz zuerst: Mit Empfang kommt immer die neueste Fassung. Antwortet das Netz nicht binnen 2,5 Sekunden,
 // kommt die zuletzt geladene Fassung aus dem Zwischenspeicher. Vorlage für testversion-bauen.mjs.
-const FASSUNG = '362477673db9';   // ändert sich mit jeder Fassung, damit der Browser diese Datei neu einliest
+const FASSUNG = 'b2e7b0703a25';   // ändert sich mit jeder Fassung, damit der Browser diese Datei neu einliest
 const SPEICHER = 'tamamdoc-vorschau';
 const DATEIEN = ['./', 'index.html', 'daten.bin', 'manifest.webmanifest', 'symbol-180.png', 'symbol-192.png', 'symbol-512.png'];
 
